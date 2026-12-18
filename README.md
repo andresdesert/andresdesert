@@ -10,17 +10,20 @@ Soy **Andrés Simahan**. Trabajo en QA desde hace más de ocho años, con experi
 
 ### Elegí por dónde empezar
 
-- **[Seguir la transferencia de Ana](https://andres-simahan.web.app/atalaya.html#wallet-case)**<br>
-  Una historia interactiva para decidir si el pago se duplicó. Se abre en el navegador.
-
 - **[Leer y ejecutar la prueba](https://github.com/andresdesert/qa-reintentos)**<br>
   Los mismos códigos HTTP, dos saldos distintos. Un ejemplo en Node.js que corre sin instalar paquetes.
 
 - **[Probar CyberWallet Lab](https://cyberwallet-lab.onrender.com/)**<br>
   Una billetera que desarrollé con Java, Spring Boot y React. Reenviá una orden y compará el comprobante con el historial.
 
-- **[Investigar un fallo en Atalaya](https://andres-simahan.web.app/entrevista.html)**<br>
-  Una reserva vence a los 120 segundos. Probá el segundo anterior, el exacto y el siguiente. Después revisá la corrección.
+- **[¿Publicarías esta versión? · Atalaya](https://andresdesert.github.io/atalaya-demo/)**<br>
+  Todas las pruebas salieron en verde. Atalaya compara dos versiones de una tienda ficticia con informes reales de Playwright y Semgrep, y muestra qué se dejó de comprobar.
+
+- **[Personalizá una tienda · Cauce](https://andresdesert.github.io/cauce-demo/)**<br>
+  Mi sistema de diseño. Cambiá la marca y probá el carrito, una reserva y un envío. Si la compra queda sin confirmar, el comprador puede consultar su pedido.
+
+- **[¿Tu tienda aguanta la promoción? · Traza](https://andresdesert.github.io/traza-demo-web/)**<br>
+  Compara dos arquitecturas con demanda simulada. No mide un sistema en producción.
 
 Los casos usan datos ficticios. CyberWallet puede tardar en arrancar después de un período de inactividad.
 

@@ -10,17 +10,20 @@ I'm **Andrés Simahan**. I've worked in QA for over eight years, including banki
 
 ### Explore the work
 
-- **[Follow Ana's transfer](https://andres-simahan.web.app/atalaya-en.html#wallet-case)**<br>
-  An interactive story. Decide whether Ana was charged twice, right in your browser.
-
 - **[Read and run the test](https://github.com/andresdesert/qa-reintentos/blob/main/README.en.md)**<br>
   The same status codes, two different balances. A Node.js exercise with no packages to install.
 
 - **[Try CyberWallet Lab](https://cyberwallet-lab.onrender.com/)**<br>
   A wallet I built with Java, Spring Boot and React. Replay a transfer and compare the receipt with the ledger. The interface is in Spanish.
 
-- **[Investigate a bug in Atalaya](https://andres-simahan.web.app/entrevista.html)**<br>
-  A reservation expires at 120 seconds. Test just before, on and after the boundary, then check the fix. This exercise is in Spanish.
+- **[Would you ship it? · Atalaya](https://andresdesert.github.io/atalaya-demo/en.html)**<br>
+  Every test passed. Atalaya compares two releases of a fictional shop using real Playwright and Semgrep reports, and shows what stopped being checked.
+
+- **[Customize a store · Cauce](https://andresdesert.github.io/cauce-demo/#en)**<br>
+  My design system. Change the brand and try the cart, a booking and a transfer. If a purchase stays unconfirmed, the buyer can check the order.
+
+- **[Can your store handle the sale? · Traza](https://andresdesert.github.io/traza-demo-web/en.html)**<br>
+  Compares two architectures under simulated demand. It does not measure a production system.
 
 All examples use fictional data. CyberWallet may take a little while to start after a period of inactivity.
 
