@@ -16,15 +16,6 @@ Soy **Andrés Simahan**. Trabajo en QA desde hace más de ocho años, con experi
 - **[Probar CyberWallet Lab](https://cyberwallet-lab.onrender.com/)**<br>
   Una billetera que desarrollé con Java, Spring Boot y React. Reenviá una orden y compará el comprobante con el historial.
 
-- **[¿Publicarías esta versión? · Atalaya](https://andresdesert.github.io/atalaya-demo/)**<br>
-  Todas las pruebas salieron en verde. Atalaya compara dos versiones de una tienda ficticia con informes reales de Playwright y Semgrep, y muestra qué se dejó de comprobar.
-
-- **[Personalizá una tienda · Cauce](https://andresdesert.github.io/cauce-demo/)**<br>
-  Mi sistema de diseño. Cambiá la marca y probá el carrito, una reserva y un envío. Si la compra queda sin confirmar, el comprador puede consultar su pedido.
-
-- **[¿Tu tienda aguanta la promoción? · Traza](https://andresdesert.github.io/traza-demo-web/)**<br>
-  Compara dos arquitecturas con demanda simulada. No mide un sistema en producción.
-
 Los casos usan datos ficticios. CyberWallet puede tardar en arrancar después de un período de inactividad.
 
 ### Una pregunta para la entrevista

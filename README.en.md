@@ -16,15 +16,6 @@ I'm **Andrés Simahan**. I've worked in QA for over eight years, including banki
 - **[Try CyberWallet Lab](https://cyberwallet-lab.onrender.com/)**<br>
   A wallet I built with Java, Spring Boot and React. Replay a transfer and compare the receipt with the ledger. The interface is in Spanish.
 
-- **[Would you ship it? · Atalaya](https://andresdesert.github.io/atalaya-demo/en.html)**<br>
-  Every test passed. Atalaya compares two releases of a fictional shop using real Playwright and Semgrep reports, and shows what stopped being checked.
-
-- **[Customize a store · Cauce](https://andresdesert.github.io/cauce-demo/#en)**<br>
-  My design system. Change the brand and try the cart, a booking and a transfer. If a purchase stays unconfirmed, the buyer can check the order.
-
-- **[Can your store handle the sale? · Traza](https://andresdesert.github.io/traza-demo-web/en.html)**<br>
-  Compares two architectures under simulated demand. It does not measure a production system.
-
 All examples use fictional data. CyberWallet may take a little while to start after a period of inactivity.
 
 ### A question for an interview
